@@ -1,0 +1,109 @@
+{
+  "checkedOn": "2026-10-11",
+  "htmlPages": 9,
+  "indexRepresentativeImages": 4,
+  "supportImageCounts": {
+    "support.html": 3,
+    "count-support.html": 3,
+    "timer-support.html": 3,
+    "routine-support.html": 3
+  },
+  "localLinksAndAnchorsValid": true,
+  "imageSourceChecks": [
+    {
+      "sitePath": "assets/board/01-today.png",
+      "source": "seikatsu-board-ios/AppStore/Storefront-2026-10-06/screenshots/iphone/01-today.png",
+      "sha256": "7e49779b14a65ff6a26fce749a3f9972a346a1b1ae9dc2c51ddc2576599b9565",
+      "bytes": 548667
+    },
+    {
+      "sitePath": "assets/board/02-countdown.png",
+      "source": "seikatsu-board-ios/AppStore/Storefront-2026-10-06/screenshots/iphone/02-countdown.png",
+      "sha256": "1468be3e3dbae130fd1899eb09c5a7567a35d6ad7f6b5c529deb33857429f4e1",
+      "bytes": 292616
+    },
+    {
+      "sitePath": "assets/board/03-settings.png",
+      "source": "seikatsu-board-ios/AppStore/Storefront-2026-10-06/screenshots/iphone/03-settings.png",
+      "sha256": "42e1470c99962183ff425fc2d3bda26253f9ee571f745b385297381ea2ee8e34",
+      "bytes": 513414
+    },
+    {
+      "sitePath": "assets/count/01-today.png",
+      "source": "seikatsu-board-count/AppStore/Storefront-2026-10-06/images/01-today.png",
+      "sha256": "b86f538ab5f1739faf073ea5abdd09e593b746d9fc672411cf113e527b811fa8",
+      "bytes": 576097
+    },
+    {
+      "sitePath": "assets/count/02-history.png",
+      "source": "seikatsu-board-count/AppStore/Storefront-2026-10-06/images/02-history.png",
+      "sha256": "afdb989d317c30dfff69e6d7e1edca136fece4b23e05e50c2da57df9b4a7683d",
+      "bytes": 484719
+    },
+    {
+      "sitePath": "assets/count/03-add-item.png",
+      "source": "seikatsu-board-count/AppStore/Storefront-2026-10-06/images/03-add-item.png",
+      "sha256": "fa42acd5ebc8c7fcd01b0507d8e7dee812dcad3d119e3552a658fd9b3d20a70a",
+      "bytes": 224516
+    },
+    {
+      "sitePath": "assets/timer/01-running.png",
+      "source": "seikatsu-board-timer/AppStore/Storefront-2026-10-04/screenshots/01-running.png",
+      "sha256": "73043886e05ece86b8897d759b84b1fdfe0981e16ffa9b19c109c1e535b09c51",
+      "bytes": 304057
+    },
+    {
+      "sitePath": "assets/timer/02-selection.png",
+      "source": "seikatsu-board-timer/AppStore/Storefront-2026-10-04/screenshots/02-selection.png",
+      "sha256": "592c5c5dd2e5f4e69691d0d5831204cb71232b9ef69d39bf297ad4eb34f622ef",
+      "bytes": 620613
+    },
+    {
+      "sitePath": "assets/timer/03-complete.png",
+      "source": "seikatsu-board-timer/AppStore/Storefront-2026-10-04/screenshots/03-complete.png",
+      "sha256": "dc57100fa3207c9c52aef35bdc8213eb4a7379c1e06ccdba7a41e18e96ab06ca",
+      "bytes": 264480
+    },
+    {
+      "sitePath": "assets/routine/01-board.png",
+      "source": "seikatsu-board-routine/AppStore/Storefront-2026-10-06/screenshots/01-together.png",
+      "sha256": "ee22b421c46b35ebbc697c2a75f151a0fe5b51acb849c0940d1ef67d52cf633c",
+      "bytes": 1446459
+    },
+    {
+      "sitePath": "assets/routine/02-any-order.png",
+      "source": "seikatsu-board-routine/AppStore/Storefront-2026-10-06/screenshots/02-any-order.png",
+      "sha256": "bc1a082f5c299804c7d9a99655e3e8409cded4c783ea0471fa063cb9b44894ef",
+      "bytes": 1362230
+    },
+    {
+      "sitePath": "assets/routine/03-editor.png",
+      "source": "seikatsu-board-routine/AppStore/Storefront-2026-10-06/screenshots/03-edit.png",
+      "sha256": "57ee08c5bd45131915770abc2d68a531d3661596a252dbc010319c3f05a62dd5",
+      "bytes": 513663
+    }
+  ],
+  "errors": [],
+  "responsiveChecks": {
+    "desktop": {
+      "width": 1280,
+      "bodyOverflow": false,
+      "galleryColumns": 3
+    },
+    "mobile": {
+      "widths": [
+        390,
+        320
+      ],
+      "bodyOverflow": false,
+      "galleryScrollContained": true
+    }
+  },
+  "navigationChecks": [
+    "index #count anchor",
+    "count support from index",
+    "count image expansion",
+    "count gallery keyboard ArrowRight"
+  ],
+  "scope": "Website UI checks only. No real-device, VoiceOver audio, App Store update, or user outcome validation."
+}
