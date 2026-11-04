@@ -1,0 +1,49 @@
+{
+  "captured_or_selected": "2026-11-03",
+  "verified": "2026-11-04",
+  "policy": "Unmodified Simulator PNGs; synthetic data only; no family records or photos",
+  "images": [
+    {
+      "file": "count/04-parent-support.png",
+      "source": "seikatsu-board-count/docs/evidence/parent-support-no-mail-2026-10-28/support-small-light.png",
+      "sha256": "d64abfbbf914146ea6d1a500120652c60ef5fa0ddbdca719e7db94ad856f907d",
+      "width": 750,
+      "height": 1334
+    },
+    {
+      "file": "board/04-parent-support.png",
+      "source": "seikatsu-board-ios/docs/evidence/count-baseline-2026-11-02/support-small-light.png",
+      "sha256": "9c565cb95fd69b9ffbb1e0c536a65c3a494c95d0c545b8779cf250f3103cc0cc",
+      "width": 750,
+      "height": 1334
+    },
+    {
+      "file": "routine/01-board.png",
+      "source": "site-routine-20261103.xcresult / RoutineInterfaceTests/testLightMainFlowAndPersistence / child-light-done-and-pending",
+      "source_commit": "db3b64b6d3a5de688e1f5b04537eed229649cc69",
+      "version": "1.1",
+      "sha256": "3f0fa4fae182e3436261eda79888b737684a5761f10db5a1e22d40a32bf3c610",
+      "width": 1320,
+      "height": 2868
+    },
+    {
+      "file": "routine/04-parent-support.png",
+      "source": "site-routine-20261103.xcresult / RoutineInterfaceTests/testLightMainFlowAndPersistence / settings-light-about",
+      "source_commit": "db3b64b6d3a5de688e1f5b04537eed229649cc69",
+      "version": "1.1",
+      "sha256": "5039acb1ccd0c714dfcf62ad6e2f3add76cda339b8db0da37f542993f0381b7c",
+      "width": 1320,
+      "height": 2868
+    },
+    {
+      "file": "timer/04-parent-support.png",
+      "source": "site-timer-20261103-capture.xcresult / TimerPolishUITests/testSupportLight / settings-review-false-false",
+      "source_commit": "4d707cbe45a8bcc4094e98bb8e5f9c0a691b997b",
+      "version": "1.1.1",
+      "sha256": "2e12c94e392146623d9c1f85db46e66c44f3b1f83c5dccf86cdc78622143ff31",
+      "width": 1320,
+      "height": 2868,
+      "test_limit": "The screenshot was captured before an accessibility-audit timeout; the app audit did not pass. The first run also reported a Dynamic Type issue and was interrupted during result finalization."
+    }
+  ]
+}

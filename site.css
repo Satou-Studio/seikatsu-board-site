@@ -46,9 +46,15 @@ figcaption { font-size: .875rem; line-height: 1.6; color: #59554d; margin-top: 8
 .steps li { margin-bottom: 16px; padding-left: 4px; }
 .steps strong { display: block; }
 .steps p { margin: 4px 0 0; }
+.help-guide { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 28px; align-items: start; padding-top: 28px; border-top: 1px solid #ded7c9; }
+.help-guide > div { min-width: 0; overflow-wrap: anywhere; }
+.help-guide h2 { margin-top: 0; }
+.help-shot { width: 100%; max-width: 260px; margin: 0 auto; }
+.help-shot img { border: 1px solid #ded7c9; background: #fff; }
 @media (max-width: 660px) {
   main { padding: 28px 16px 40px; }
   .apps { grid-template-columns: 1fr; }
   article { padding: 20px; }
   .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 190px; }
+  .help-guide { grid-template-columns: 1fr; gap: 16px; }
 }

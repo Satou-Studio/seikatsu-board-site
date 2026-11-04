@@ -1,0 +1,37 @@
+{
+  "started": "2026-11-03",
+  "completed_local_checks": "2026-11-04",
+  "scope": "Website source and local browser checks, not app-wide accessibility approval or App Store release proof",
+  "static_check": {
+    "command": "python3 scripts/verify_site.py",
+    "result": "passed",
+    "pages": 9,
+    "internal_links": 49,
+    "image_elements": 20,
+    "unique_image_files": 16,
+    "unmodified_new_or_replaced_images": 5
+  },
+  "browser_checks": {
+    "date": "2026-11-03",
+    "pages": ["index.html", "count-support.html", "routine-support.html", "timer-support.html", "support.html"],
+    "viewport_widths": [320, 390, 1280],
+    "document_horizontal_overflow": false,
+    "download_buttons_minimum_height_css_px": 52,
+    "desktop_app_columns": 2,
+    "mobile_help_columns": 1,
+    "navigation": ["Index to Routine anchor", "Routine anchor to its support page", "Support screenshot to original 1320x2868 image and back"],
+    "final_timer_image_check": {
+      "date": "2026-11-04",
+      "viewport_width": 1280,
+      "document_width": 1280,
+      "loaded": true,
+      "natural_width": 1320,
+      "natural_height": 2868
+    }
+  },
+  "app_capture_checks": {
+    "routine": "One existing UI test passed using synthetic data on a dedicated Simulator",
+    "timer": "Screenshot captured; one UI test failed at accessibility audit. First run reported partially unsupported Dynamic Type and did not finish result finalization; second run preserved an audit timeout in a completed result bundle. Not an app audit pass."
+  },
+  "publication_assumption": "User explicitly requested website copy to assume every currently submitted version is public, including Timer 1.1.1. Do not treat this assumption as independent Apple approval verification."
+}
