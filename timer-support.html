@@ -6,11 +6,20 @@
   <title>生活ボードタイマー サポート</title>
   <meta name="description" content="生活ボードタイマーの使い方。開始・一時停止・終了、用途の並べ替えとスクロール、レビュー・お問い合わせへの進み方を紹介します。">
   <link rel="stylesheet" href="./site.css">
+  <link rel="alternate" hreflang="en" href="./en/timer-support.html">
+  <script>
+    // Keep the published app's URL working; an explicit Japanese choice wins.
+    if (!new URLSearchParams(location.search).has('lang') &&
+        /^en(?:-|$)/i.test(navigator.languages?.[0] || navigator.language)) {
+      location.replace('./en/timer-support.html' + location.hash);
+    }
+  </script>
 </head>
 <body class="support-page">
 <main>
   <nav aria-label="シリーズ案内"><a href="./index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#155b99;">生活ボードシリーズのアプリ一覧へ</a></nav>
   <h1>生活ボードタイマー サポート</h1>
+  <p><a href="./en/timer-support.html" hreflang="en" lang="en">English support</a></p>
   <p>生活ボードタイマーをご利用いただきありがとうございます。</p>
 
   <section aria-labelledby="screen-examples">
